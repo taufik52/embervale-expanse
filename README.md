@@ -1,8 +1,8 @@
 # Embervale Expanse
 
-![make.fun competition](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
-![rank](https://make.fun/badge/best-open-world-game-20261224-0000/taufik52/embervale-expanse/rank.svg)
-![reward](https://make.fun/badge/best-open-world-game-20261224-0000/taufik52/embervale-expanse/reward.svg)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/taufik52/embervale-expanse/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/taufik52/embervale-expanse/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An original open-world exploration game that runs fully offline in a desktop
 browser. Roam a hand-built multi-biome valley — meadows, pine forest, desert,
